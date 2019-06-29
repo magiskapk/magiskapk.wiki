@@ -1,4 +1,4 @@
-elcome to the magiskapk wiki!
+Welcome to the magiskapk wiki!
 
 ![Magisk ](https://www.magiskapk.com/wp-content/uploads/2019/02/MagiskApk.png)
 
