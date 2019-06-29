@@ -1,3 +1,3 @@
-Welcome to the magiskapk wiki!
+elcome to the magiskapk wiki!
 
-Please Visit the Download page for more info on Magisk Apk 
+Please Visit more info on [Magisk Apk V19.3](https://github.com/magiskapk/magiskapk/wiki/Magisk-Apk-V19.3)
